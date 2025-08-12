@@ -1,0 +1,117 @@
+*{
+    font-family: "Poppins";
+}
+#offcanvasExample{
+    width: 314px;
+}
+
+.logo  a{
+    color: black;
+}
+
+.drop select{
+    padding-bottom: 11px;
+    margin-bottom: 2px;
+    border-bottom: 1px solid #dd9933;
+    border-radius: 0;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    font-size: 0.8rem;
+    color: black;
+    font-weight:500 ;
+    font-family: "Poppins";
+
+}
+
+.drop select:focus-visible{
+    border: none;
+    box-shadow: none;
+    border-bottom: 1px solid #dd9933;
+
+}
+
+.need-as{
+    font-size: 0.95rem;
+}
+
+.i1{
+    font-size: 0.8rem;
+    font-family: "Poppins";
+    color: black;
+}
+
+.cinfo{
+    font-size: 0.8rem;
+    padding-right: 95px;
+}
+
+.i1 a{
+    color: black;
+    text-decoration: none;
+}
+
+.call{
+    font-weight: 800;
+    font-size: 0.8rem;
+}
+
+.build{
+    font-weight: 800;
+    padding-right: 11px;
+}
+
+
+.Acli a{
+    color: black;
+    font-family: "Poppins";
+    text-decoration: none;
+    font-size: 0.8rem;
+    padding: 4px 0;
+    text-align: start;
+
+}
+
+.Acli button{
+    padding: 8px;
+    border:1px solid #dd9933 ;
+    border-top:none ;
+    border-left: none;
+    border-right: none;
+}
+
+
+
+.accordion-item:focus-within .Acli button {
+    /* border: none; */
+    background-color: white;
+    box-shadow: none;
+    
+}
+
+.accordion-item:focus-within .accordion-body{
+    border-bottom: 1px solid #dd9933;
+}
+  
+
+.AI{
+        border: none;
+        border-radius: 0;
+}
+
+
+.drop{
+    margin: 0 0 50px 0;
+}
+
+.info{
+    text-align: start;
+}
+
+
+#new{
+    display: none;
+    width: 0;
+    height: 0;
+    border: 0;
+}

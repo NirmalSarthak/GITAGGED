@@ -1,0 +1,157 @@
+/* Base Styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Navbar container */
+.list-all {
+    background-color: #630e00;
+    height: 69px;
+    width: 100%;
+}
+
+/* Flexbox for Navbar list */
+.list1 {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Individual list item */
+.list1 li {
+    margin: 0;
+
+}
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+/* Style for the links */
+.list1 li a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    /* padding: 10px; */
+    margin: 5px;
+}
+
+/* Hover effect on links */
+.list1 li a:hover {
+    color: white;
+    width: auto;
+}
+
+/* Style for dropdown arrows */
+.list1 li a svg {
+    margin-left: 5px;
+    margin-right: 9px;
+}
+
+/* Submenu dropdown styles */
+.submenu {
+    width: 180px;
+    list-style-type: none;
+    background-color: white;
+    position: absolute;
+    opacity:0;
+    z-index: -99;
+    transition: all ease 0.5s;
+    padding: 0;
+    box-shadow: 1px 1px 5px #630e00;
+    margin-top: 22px;
+}
+
+/* Display the submenu when hovering on the parent list item */
+.list1 li:hover .submenu {
+   opacity: 1;
+    z-index: 99;
+    margin-top: 19px;
+}
+
+/* Style submenu list items */
+.submenu li {
+    width: 100%;
+}
+
+.submenu li a {
+    color: #630e00;
+    text-align: center;
+    padding: 4px;
+    margin-bottom: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.submenu li a:hover {
+    color: #630e00;
+    box-shadow: 1px 1px 5px #630e00;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .list1 {
+        flex-direction: column;  /* Stack items vertically */
+        align-items: flex-start;
+        padding-left: 20px;
+    }
+
+    .list1 li a {
+        padding: 10px 20px;
+        width: 100%;
+    }
+
+    .submenu {
+        position: relative;
+        display: block;
+        box-shadow: none;
+    }
+
+    .list1 li:hover .submenu {
+        display: block;
+        position: relative;
+        margin-top: 0;
+    }
+}
+
+/* For smaller screens, hide the navbar completely */
+/* @media (max-width: 480px) {
+    .list-all {
+        display: none;
+    }
+} */
+
+
+@media (max-width:1088px){
+    .list-all {
+        background-color: #630e00;
+        height: 80px;
+        width: 100%;
+        padding: 0;
+    }
+
+    @media ((min-width:0) and (max-width:992px)){
+        .list-all {
+            width: 0;
+            height: 0;
+            padding-top: 5rem;
+        }
+        .list1 li {
+            margin: 0;
+            display: none;
+        }
+        
+    }
+}

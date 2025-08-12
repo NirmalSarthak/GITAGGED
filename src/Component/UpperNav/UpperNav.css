@@ -1,0 +1,170 @@
+/* Base Styles */
+.upnav-main {
+    padding: 20px;
+    box-shadow: 0 1px 15px rgba(0, 0, 0, .08);
+  }
+  
+  .cartfont{
+    font-weight: 800;
+  }
+  
+  .Upnav {
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    line-height: 1.5;
+    font-size: 0.8rem;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+  }
+  
+  .logoimg {
+    max-height: 30px;
+    max-width: 100%;
+  }
+  
+  .inpara {
+    padding: 5px 0 0 0;
+    margin: 0.6988rem 0 0 0;
+    font-size: 0.85rem;
+  }
+  
+  .searchbar {
+    margin: 0 2rem;
+    width: 40%;
+  }
+  
+  .linkbtn1:nth-child(1) {
+    border-right: 1px solid gray;
+  }
+  
+  .linkbtn1 a {
+    color: #8a1a16;
+    padding: 0.4rem;
+    font-family: "Poppins";
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  
+  .btn-section {
+    text-wrap: nowrap;
+    /* width: 20%;
+    padding-left: 2rem; */
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .btn-section a {
+    display: inline-block;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .CartLogo a{
+    color: black;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .Upnav {
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: center;
+    }
+  
+    .logoimg {
+      height: 30px;
+    }
+  
+    .inpara {
+      font-size: 0.75rem;
+      width: 100%;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+  
+    .searchbar {
+      width: 80%;
+      margin-left: 0;
+      margin-top: 1rem;
+    }
+  
+    .btn-section {
+      width: 100%;
+      justify-content: center;
+      padding-left: 0;
+      margin-top: 1rem;
+    }
+  
+    .linkbtn1 {
+      margin: 0.5rem 0;
+      border-right: none;
+    }
+  
+    .linkbtn1 a {
+      font-size: 1rem;
+      padding: 0.5rem 0;
+    }
+  }
+  
+  @media (max-width: 480px) {
+  
+    .inpara {
+      font-size: 0.75rem;
+      margin-top: 0;
+    }
+  
+    .searchbar {
+      width: 90%;
+    }
+  
+    .btn-section {
+      width: 100%;
+      justify-content: center;
+    }
+  
+    .linkbtn1 {
+      margin: 0.5rem 0;
+    }
+  }
+  
+  @media(max-width:992px){
+
+    .upnav-main{
+      position: fixed;
+      padding: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+
+    .inpara{
+      padding: 0;
+      margin: 0;
+      font-size: 0.75rem;
+    }
+
+    .searchbar {
+        display: none;
+      }
+    .Upnav{
+      display: grid;
+      grid-template-columns: auto auto auto;
+      justify-content: space-between;
+      padding: 19px 8px 8px 8px;
+    }
+    .btn-section{
+     display: none;
+    }
+    .CartLogo{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 55px;
+      height: 100%;
+    }
+  }
+
+  @media(min-width:992px){
+    .CartLogo{
+      display: none;
+    }
+  }

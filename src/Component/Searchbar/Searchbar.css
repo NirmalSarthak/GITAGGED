@@ -1,0 +1,39 @@
+.sbar:focus{
+    border-left: 1px solid white;
+    background-color: #f8f8f8;
+}
+
+.sbar{
+    border-left: none;
+    background-color: #f8f8f8;
+}
+
+.cbtn{
+    border-top-right-radius:0 ;
+    border-bottom-right-radius:0 ;
+    border-top-left-radius:4px;
+    border-bottom-left-radius:4px;
+    height: 100%;
+    padding: .61rem;
+    border-right: 1px solid white;
+    background-color: #f8f8f8;
+}
+
+.input-group:focus-within > .sbar{
+    border-left:none ;
+    box-shadow: none;
+}
+
+.inc-btn:focus-within > .cbtn{
+    color: gray;
+    border-right:1px solid white;
+    background-color: #f8f8f8;
+
+}
+
+.cbtn:hover{
+    background-color: #f8f8f8;
+    border-right: 1px solid white;
+    color: gray;
+}
+

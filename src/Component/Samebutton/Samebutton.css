@@ -1,0 +1,31 @@
+.bord-hover{
+    border:none;
+    border-radius: 5px;
+    padding : 14px 8px;
+    width:98%;
+}
+
+.bord-hover:hover{
+    border:none;
+    border-radius :5px;
+    padding : 14px 8px;
+    width:98%;
+}
+
+
+@media(max-width:768px){
+    .bord-hover{
+        border:none;
+        border-radius :5px;
+        padding : 6px 8px;
+        width:100%;
+        font-size: 13px;
+    }
+    .bord-hover:hover{
+        border:none;
+        border-radius :5px;
+        padding : 6px 8px;
+        width:100%;
+        font-size: 13px;    
+    }
+}

@@ -1,0 +1,129 @@
+.foot-color{
+background-color: #3A0D0D;
+}
+
+.img1 img{
+    max-width:100%;
+}
+
+.gitlist{
+    text-align: start;
+}
+
+.gitlist ul{
+    color: white;
+    list-style-type: none;
+    padding: 0;
+    font-size: 0.94rem;
+    font-family: "Poppins";
+}
+
+.gitlist ul li{
+    margin: 8px 0;
+}
+
+.gitlist ul li a{
+    color: white;
+    text-decoration: none;
+}
+
+.githead{
+    color: white;
+}
+
+.githead h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footline{
+    font-family: "Poppins";
+    font-weight: 600;
+    color: white;
+    padding: 28px;
+}
+
+.frow{
+    padding: 20px;
+    margin: auto;
+    display: block;
+}
+
+.wh{
+    max-width: 265px;
+    height: 232px;
+    padding: 10px;
+    
+}
+
+.eight{
+    /* width: 80%; */
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Medialogo a{
+    color: white;
+    border-radius: 10%;
+    margin: 0 2px;
+}
+
+.yt{
+    width: 50px;
+    height: 50px;
+    background-color: #cd201f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fc{
+    width: 50px;
+    height: 50px;
+    background-color: #3b5998;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.in{
+    width: 50px;
+    height: 50px;
+    background-color: #262626;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ratingimg{
+    margin: 18px 0 0 0;
+}
+
+.ratingimg img{
+    max-width: 100%;
+}
+
+@media(max-width:768px){
+
+    .eight{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+    
+    .img1{
+        margin: auto;
+    }
+
+    .wh{
+        padding: 0;
+        height:auto;
+    }
+
+    .footline{
+        font-size: 15px;
+    }
+
+}
